@@ -245,6 +245,26 @@
 }
 .job-result b { color: var(--lime); font-weight: 600; }
 
+.job-photo { margin: 16px 0 0; }
+.job-photo img {
+  display: block;
+  width: 100%;
+  max-height: 210px;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+.job-photo figcaption {
+  margin-top: 8px;
+  font: 400 10px/1.6 var(--mono);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .job-photo img { max-height: 180px; }
+}
+
 /* education ------------------------------------------------ */
 .edu {
   display: grid;
@@ -421,6 +441,10 @@
           <span class="job-date">2026.05 — 2026.08</span>
         </div>
         <p class="job-context">头山村度假村内综合性度假酒店，含 118 间客房、餐饮及温泉业态，联动度假村景区开发组合套餐。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-01.jpg" alt="参谷温泉度假酒店实景">
+          <figcaption>实景示意 · 参谷温泉度假酒店</figcaption>
+        </figure>
         <ul>
           <li><strong>全面负责经营与营收目标</strong>：制定年度预算与营销计划，主持月度经营分析，对营收、利润及客户满意度负责。</li>
           <li><strong>主导线上营销与渠道销售</strong>：统筹 OTA（携程 / 美团 / 飞猪）价格策略、排名优化与平台大促，推动抖音、小红书围绕景区 × 酒店组合套餐内容种草引流。</li>
@@ -436,6 +460,10 @@
           <span class="job-date">2024.03 — 2026.04</span>
         </div>
         <p class="job-context">任职酒店副总经理（总支配人），全盘负责酒店运营、人力与销售闭环，主抓国际拓客、景区组合产品与收益管理。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-02.jpg" alt="东京酒店客房实景">
+          <figcaption>实景示意 · 东京酒店运营场景</figcaption>
+        </figure>
         <ul>
           <li><strong>全盘运营及管理</strong>：统筹多家酒店与客房全周期经营，涵盖入住率提升、收益管理、客服标准化、成本管控及线上渠道运营。</li>
           <li><strong>搭建运营与销售团队</strong>：负责招聘、岗位调配与流程标准化，建立人才培养机制与 KPI 考核，为多店扩张储备核心人力。</li>
@@ -452,6 +480,10 @@
           <span class="job-date">2021.06 — 2022.09</span>
         </div>
         <p class="job-context">全盘负责赤峰区域多家景区（乌兰布统、阿斯哈图石林 5A、达里湖 4A 等）及联动酒店的战略规划、资源整合、组合产品策划与渠道销售，操盘「景区 + 酒店」目的地营销闭环。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-03.jpg" alt="赤峰景区实景">
+          <figcaption>实景示意 · 赤峰景区目的地营销</figcaption>
+        </figure>
         <ul>
           <li><strong>年度营销策略与经营规划</strong>：负责市场调研与经营数据分析，制定统一的年度营销策略、推广节奏及绩效考核体系。</li>
           <li><strong>景区 × 酒店组合产品</strong>：构建「吃住行游购娱」一体化产品体系，联合策划「亲子研学、周边游、直通车」等系列套餐。</li>
@@ -468,6 +500,10 @@
           <span class="job-date">2020.09 — 2021.06</span>
         </div>
         <p class="job-context">全盘统筹滑雪场与酒店组合产品的全生命周期管理、全渠道分销策略、定价与市场销售团队运营。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-04.jpg" alt="多乐美地滑雪场雪道实景">
+          <figcaption>实景示意 · 多乐美地滑雪度假区</figcaption>
+        </figure>
         <ul>
           <li><strong>运营管理</strong>：主导门票、酒店、套餐等产品的全周期管理，负责成本核算与竞品对标定价，持续优化线上产品转化率。</li>
           <li><strong>全渠道分销与直销突破</strong>：统筹携程、飞猪、美团等 OTA 战略合作，争取 S 级资源位，推动 OTA 订单增长并拓展私域直销。</li>
@@ -482,6 +518,10 @@
           <span class="job-date">2016.03 — 2020.09</span>
         </div>
         <p class="job-context">全面负责公司文旅业务战略规划与销售体系搭建，主导长白山、东北全境及跨区滑雪场与度假酒店的组合产品整合及渠道分销。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-05.jpg" alt="长白山度假酒店雪景实景">
+          <figcaption>实景示意 · 长白山文旅度假产品</figcaption>
+        </figure>
         <ul>
           <li><strong>业务规划 0-1</strong>：整合自有旅行社与携程、飞猪等 OTA 渠道，构建「自有渠道 + OTA + 新媒体」全渠道营销网络。</li>
           <li><strong>产品策划及运营</strong>：主导长白山、吉林、东北全域及海参崴跨境产品线，整合滑雪场与度假酒店资源，打造「滑雪 + 度假」「景 + 酒」「跨境 + 文化」多元组合矩阵。</li>
@@ -496,6 +536,10 @@
           <span class="job-date">2012.12 — 2016.03</span>
         </div>
         <p class="job-context">参与度假区线上线下全渠道销售运营，负责价格策略制定、数据体系搭建及客户体验优化。</p>
+        <figure class="job-photo">
+          <img src="assets/experience/job-06.webp" alt="万达长白山国际度假区酒店实景">
+          <figcaption>实景示意 · 万达长白山国际度假区</figcaption>
+        </figure>
         <ul>
           <li><strong>全渠道销售运营</strong>：负责 OTA、官网、自营系统等渠道日常运营与营销活动策划，统一景区门票与酒店套餐的报价、库存口径。</li>
           <li><strong>动态价格策略</strong>：健全数据维护机制，保障报价、库存数据准确，改善旺季库存周转。</li>
