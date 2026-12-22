@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
-"""由双方向简历 HTML 生成 kimfm.com/resume.html，保证网页与 PDF 视觉一致，
+"""由简历 HTML 生成 kimfm.com/resume.html，保证网页与 PDF 视觉一致，
 并额外加入顶部品牌导航与项目实景照片（打印时隐藏）。"""
 import os
 import re
 
 ROOT = "C:/Users/92704/WorkBuddy/2026-12-20-09-40-03"
-SRC = os.path.join(ROOT, "resumes", "金星简历-景区酒店管理双方向.html")
+SRC = os.path.join(ROOT, "resumes", "金星KIM-景区管理酒店管理简历.html")
+PDF_NAME = "金星KIM-景区管理酒店管理简历.pdf"
 OUT = os.path.join(ROOT, "kimfm.com", "resume.html")
 
 html = open(SRC, encoding="utf-8").read()
@@ -83,10 +84,10 @@ WEB_BAR = r'''
   </a>
   <div class="web-bar-actions">
     <span class="web-bar-note">景区管理 + 酒店管理</span>
-    <a class="dl" href="resume.pdf" download>下载 PDF</a>
+    <a class="dl" href="{PDF_NAME}" download="{PDF_NAME}">下载 PDF</a>
   </div>
 </div>
-'''
+'''.replace("{PDF_NAME}", PDF_NAME)
 html = html.replace("<body>", "<body>" + WEB_BAR, 1)
 
 # 5) 项目实景照片（仅网页显示）
