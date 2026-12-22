@@ -20,8 +20,8 @@ assert n == 1, "portrait replacement failed"
 
 # 2) 元信息
 html = html.replace(
-    "<title>金星 - 景区管理 + 酒店管理双方向简历</title>",
-    '<title>金星 — 景区管理 + 酒店管理双方向简历 | KiMFm.com</title>\n'
+    "<title>金星 - 景区管理 + 酒店管理简历</title>",
+    '<title>金星 — 景区管理 + 酒店管理简历 | KiMFm.com</title>\n'
     '<meta name="description" content="金星（Kim）的个人简历：14年+景区与酒店运营管理经验，擅长体系化、标准化、数字化、智能化运营，带领跨职能团队。">\n'
     '<link rel="canonical" href="https://kimfm.com/resume">\n'
     '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 32 32\'%3E%3Crect width=\'32\' height=\'32\' rx=\'8\' fill=\'%23152642\'/%3E%3Cpath d=\'M10 8v16M22 8v16M10 16h12\' stroke=\'%23f3ece3\' stroke-width=\'2.5\' fill=\'none\'/%3E%3C/svg%3E">',
@@ -82,7 +82,7 @@ WEB_BAR = r'''
     <span class="avatar" aria-hidden="true">K</span><span>KiMFm.com</span>
   </a>
   <div class="web-bar-actions">
-    <span class="web-bar-note">景区管理 + 酒店管理双方向</span>
+    <span class="web-bar-note">景区管理 + 酒店管理</span>
     <a class="dl" href="resume.pdf" download>下载 PDF</a>
   </div>
 </div>
