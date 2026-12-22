@@ -30,7 +30,7 @@ html = html.replace(
 
 # 3) 网页专属样式（打印时全部隐藏，保持与 PDF 一致）
 WEB_CSS = r'''
-  /* ---- 网页专属：分页展示 / 顶部导航 / 项目实景照片 ---- */
+  /* ---- 网页专属：分页展示 / 顶部导航 ---- */
   .web-bar{
     position:sticky; top:0; z-index:20; height:52px;
     display:flex; align-items:center; justify-content:space-between; gap:16px;
