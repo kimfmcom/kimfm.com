@@ -21,9 +21,9 @@
   }
   .page{
     width:210mm; min-height:297mm; margin:24px auto; background:#fff;
-    padding:12mm 15mm; box-shadow:0 4px 24px rgba(0,0,0,.08);
+    padding:10mm 14mm; box-shadow:0 4px 24px rgba(0,0,0,.08);
   }
-  header{border-bottom:3px solid var(--ink); padding-bottom:6px; margin-bottom:8px;}
+  header{border-bottom:3px solid var(--ink); padding-bottom:5px; margin-bottom:6px;}
   .header-main{display:flex; justify-content:space-between; align-items:flex-start; gap:16px;}
   .header-info{flex:1; min-width:0;}
   .name-row{display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px;}
@@ -38,29 +38,34 @@
   .contact span b{color:var(--body); font-weight:600;}
   .contact a{color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(42,110,160,.35);}
   .photo{width:88px; height:auto; border:2px solid var(--ink); border-radius:2px; flex-shrink:0; display:block;}
-  section{margin-bottom:9px;}
+  section{margin-bottom:6px;}
   h2{
     font-size:14px; color:var(--ink); font-weight:800; letter-spacing:1px;
     padding-left:10px; border-left:4px solid var(--accent);
     margin-bottom:4px; line-height:1.2;
   }
   .summary{font-size:12px; color:var(--body);}
-  .summary p{margin-bottom:3px;}
+  .summary p{margin-bottom:3px; text-align:justify; text-justify:inter-ideograph;}
   .tagline{color:var(--ink); font-weight:700;}
   ul.pts{list-style:none; margin:3px 0 0;}
-  ul.pts li{position:relative; padding-left:14px; margin-bottom:2px; font-size:11.8px;}
+  ul.pts li{position:relative; padding-left:14px; margin-bottom:1.5px; font-size:11.5px; text-align:justify; text-justify:inter-ideograph;}
   ul.pts li::before{
     content:""; position:absolute; left:2px; top:8px;
     width:5px; height:5px; background:var(--accent); border-radius:50%;
   }
   ul.pts a{color:var(--accent); text-decoration:none; border-bottom:1px solid rgba(154,107,63,.35);}
   /* 核心管理能力卡片 */
-  .cap-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:8px;}
-  .cap{background:var(--blue-soft); border-top:3px solid var(--accent); border-radius:3px; padding:8px 9px;}
-  .cap b{display:block; color:var(--ink); font-size:12px; margin-bottom:4px; letter-spacing:.5px;}
+  .cap-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:6px;}
+  .cap{background:var(--blue-soft); border-top:3px solid var(--accent); border-radius:3px; padding:6px 8px;}
+  .cap b{display:block; color:var(--ink); font-size:12px; margin-bottom:4px; letter-spacing:.5px; text-align:left;}
   .cap span{font-size:10.8px; color:var(--muted); line-height:1.45;}
+  /* 酒店管理专长 */
+  .spec-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:5px 8px;}
+  .spec{background:var(--accent-soft); border-left:3px solid var(--ink); border-radius:2px; padding:5px 8px; text-align:justify; text-justify:inter-ideograph;}
+  .spec b{display:inline; color:var(--ink); font-size:11.5px; margin-right:6px;}
+  .spec span{font-size:10.8px; color:var(--body); line-height:1.45;}
   /* 工作经历 */
-  .job{margin-bottom:7px; page-break-inside:avoid;}
+  .job{margin-bottom:5px; page-break-inside:avoid;}
   .job-hd{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px;
     border-bottom:1px dashed var(--line); padding-bottom:2px; margin-bottom:2px;}
   .job-title{font-size:12.3px; color:var(--ink); font-weight:800;}
@@ -82,10 +87,10 @@
     font-size:9.5px; color:#98a1ae; text-align:center;}
   .pb{display:none;}
   @media print{
-    body{background:#fff;}
+    body{background:#fff; zoom:0.93;}
     .page{width:auto; min-height:auto; margin:0; padding:0; box-shadow:none;}
     .pb{display:block; break-before:page; page-break-before:always;}
-    @page{size:A4; margin:7mm 11mm;}
+    @page{size:A4; margin:6mm 10mm;}
   }
 
   /* ---- 网页专属：分页展示 / 顶部导航 ---- */
@@ -133,10 +138,7 @@
   </div>
 </div>
 
-<div class="page sheet-1">
-
-
-  <header>
+<div class="page sheet-1"><header>
     <div class="header-main">
       <div class="header-info">
         <div class="name-row">
@@ -161,18 +163,28 @@
   <section>
     <h2>自我评价</h2>
     <div class="summary">
-      <p><span class="tagline">深耕文旅、景区与酒店运营 14 年+</span>，历任民俗酒店总经理、酒店副总经理、市场销售总监及文旅集团总监，具备“景区 × 酒店”双业态从资源统筹、产品打造到经营交付的全链路闭环能力，熟悉万达长白山及多家度假酒店的资源整合及组合产品打造。</p>
-      <p>管理上擅长以<b>体系化、标准化、数字化、智能化</b>驱动运营：以年度预算与月度经营分析构建<b>体系化</b>经营闭环，以服务 SOP 与流程重构落实<b>标准化</b>交付，以数据看板、动态定价与 OTA 运营实现<b>数字化</b>增长，善用 WorkBuddy 等 AI 工具梳理流程、搭建分析框架与沉淀标准化文档推进<b>智能化</b>协同；<b>带领跨职能团队</b>多年完成经营目标。</p>
+      <p><span class="tagline">深耕文旅、景区与酒店运营 14 年+</span>，历任民俗酒店总经理、酒店副总经理、市场销售总监及文旅集团总监，具备“景区 × 酒店”双业态从资源统筹、产品打造到经营交付的全链路闭环能力，覆盖前厅、客房、餐饮及民俗体验等酒店业态的经营管理、收益管控与团队建设；熟悉万达长白山及多家度假酒店的资源整合及组合产品打造。</p>
+      <p>管理上擅长以<b>体系化、标准化、数字化、智能化</b>驱动运营：以年度预算与月度经营分析构建<b>体系化</b>经营闭环，以服务 SOP、房态与库存口径统一、服务质量检查落实<b>标准化</b>交付，以运营数据看板、动态定价与 OTA 运营实现<b>数字化</b>增长，善用 WorkBuddy 等 AI 工具梳理流程、搭建分析框架与沉淀标准化文档推进<b>智能化</b>协同；<b>带领跨职能团队</b>多年完成经营目标。</p>
     </div>
   </section>
 
   <section>
     <h2>核心管理能力</h2>
     <div class="cap-grid">
-      <div class="cap"><b>体系化经营</b><span>“预算—经营分析—复盘”闭环；年度策略与绩效考核体系；全渠道营销网络搭建。</span></div>
-      <div class="cap"><b>标准化运营</b><span>服务 SOP 与质量管控；预订至退房全流程梳理；报价与库存口径统一；可复制的连锁化管理。</span></div>
-      <div class="cap"><b>数字化管理</b><span>运营数据看板与转化复盘；多平台监控与动态定价；RevPAR 收益管理；善用 WorkBuddy 等 AI 工具梳理流程、沉淀标准化文档。</span></div>
-      <div class="cap"><b>景酒一体化统筹</b><span>“吃住行游购娱”资源统筹；住宿+门票/雪票/民俗体验组合产品；5A/4A 景区与度假酒店联动。</span></div>
+      <div class="cap"><b>体系化经营</b><span>“预算—经营分析—复盘”闭环；年度策略与绩效考核体系；前厅/客房/餐饮协同与全渠道营销网络搭建。</span></div>
+      <div class="cap"><b>标准化运营</b><span>服务 SOP 与质量检查；预订→入住→退房全流程梳理；房态、报价与库存口径统一；岗位职责、排班培训与可复制的连锁化管理。</span></div>
+      <div class="cap"><b>数字化与收益管理</b><span>运营数据看板与转化复盘；多平台监控与动态定价；RevPAR、GOP 及能耗成本管控；善用 WorkBuddy 等 AI 工具梳理流程、沉淀标准化文档。</span></div>
+      <div class="cap"><b>景酒一体化统筹</b><span>“吃住行游购娱”资源统筹；住宿+门票/雪票/民俗体验组合产品；5A/4A 景区与度假酒店联动及联合推广。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>酒店管理专长</h2>
+    <div class="spec-grid">
+      <div class="spec"><b>前厅与客房运营</b><span>预订、入住、退房全流程管理；房态与清扫排班协同；客房品质巡检与客诉闭环处理。</span></div>
+      <div class="spec"><b>餐饮与多元业态</b><span>餐饮、民俗体验等业态联动经营；宴会及团队接待统筹；营业时段与动线协调。</span></div>
+      <div class="spec"><b>收益与成本管控</b><span>动态定价与套餐库存管理；出租率、平均房价、RevPAR / GOP 跟踪；能耗监测与采购协同降耗。</span></div>
+      <div class="spec"><b>服务质量与团队</b><span>服务 SOP 与质检机制；员工培训、排班与绩效考核；消防、卫生、食品安全与安全生产管理。</span></div>
     </div>
   </section>
 
@@ -182,17 +194,21 @@
     <div class="job">
       <div class="job-hd">
         <div class="job-title">防川民俗酒店 <span class="ind">| 民俗主题酒店 · 联动 AAAA 级景区</span></div>
-        <div class="job-time">2026.09 — 2026.12</div>
+        <div class="job-time">2026.05 — 2026.12</div>
       </div>
       <div class="job-role">总经理</div>
       <ul class="pts">
-        <li>全面负责酒店经营管理与年度经营目标，建立“预算—经营分析—复盘”体系化经营闭环，统筹客房、餐饮与民俗体验业态，对营收、利润及客户满意度负责。</li>
+        <li>全面负责酒店经营管理与年度经营目标，建立“年度预算—月度经营分析—复盘改进”体系化经营闭环，统筹前厅、客房、餐饮与民俗体验业态，对营收、利润及客户满意度负责。</li>
+        <li>深化酒店标准化运营，梳理预订→入住→退房全流程，统一房态、报价与库存口径，完善服务 SOP、客房品质巡检与客诉闭环，明确岗位职责、排班与培训考核机制。</li>
         <li>与当地 AAAA 级景区建立景酒联动机制，整合景区游览、酒店住宿与民俗文化体验资源，参与设计“住宿 + 景区门票 + 民俗体验”一体化产品。</li>
-        <li>参与景酒联合推广营销，统筹 OTA、新媒体与旅行社等渠道，统一产品口径与价格体系，推动景区客流与酒店住宿相互转化。</li>
-        <li>完善服务标准化 SOP 与质量管控，明确岗位职责边界，负责团队建设、绩效考核与安全生产。</li>
+        <li>参与金沙滩公园开业筹备，协同完成园区功能分区、游览动线、服务点位与配套业态梳理，跟进设施设备验收、开园物资与供应商对接，建立园务与酒店前厅、客房、餐饮的协同衔接机制。</li>
+        <li>参与编制金沙滩公园开园服务标准、票务核验与游客接待流程，协同开展岗前培训、岗位排班与开园演练，落实安全巡查、应急处置预案与现场秩序管理。</li>
+        <li>参与景酒联合推广营销，统筹 OTA、新媒体与旅行社等渠道，统一产品口径与价格体系，维护渠道评价与口碑，配合策划金沙滩公园“游览 + 住宿 + 民俗体验”联动推广方案，推动景区客流与酒店住宿相互转化。</li>
+        <li>跟踪出租率、平均房价与套餐转化等经营数据，结合节假日与景区客流实施动态定价与分层销售，并通过能耗监测与采购协同控制运营成本。</li>
+        <li>负责团队建设、绩效考核与安全生产，落实消防、卫生与食品安全常态化管理。</li>
       </ul>
-      <div class="result">成果：推动“景 + 酒 + 民俗”一体化产品落地，形成景区与酒店联动经营的常态化机制。</div>
-      <div class="tags"><span>体系化经营</span><span>景酒一体化产品</span><span>联合推广营销</span></div>
+      <div class="result">成果：推动“景 + 酒 + 民俗”一体化产品落地，完成金沙滩公园开园筹备与园务衔接，形成景区、公园与酒店联动经营的常态化机制。</div>
+      <div class="tags"><span>体系化经营</span><span>前厅客房管理</span><span>金沙滩公园筹备</span><span>景酒一体化产品</span><span>联合推广营销</span></div>
     </div>
 
     <div class="job">
@@ -203,33 +219,32 @@
       <div class="job-role">运营负责人 · 酒店副总经理（总支配人）</div>
       <ul class="pts">
         <li>全盘负责酒店运营、人力与销售闭环，参与多家酒店及客房全周期经营管理，主抓国际拓客、景酒组合产品与收益管理。</li>
-        <li>参与预订→入住→退房全流程 SOP 重构，梳理客房清扫→入住接待→民宿申请等核心流程，明确岗位职责边界，提升标准化交付效率。</li>
-        <li>监控 Booking、Expedia、携程等多平台数据与竞品动态，对“房 + 景区”组合套餐实施动态定价，提升整体 RevPAR。</li>
-        <li>参与运营与销售团队搭建，统筹合规运营与公安、消防常态化检查，通过能耗监测与供应链集采控制损耗。</li>
+        <li>参与预订→入住→退房全流程 SOP 重构，梳理客房清扫→入住接待→民宿申请等核心流程，明确岗位职责边界，统一房态与库存口径，提升标准化交付效率。</li>
+        <li>监控 Booking、Expedia、携程等多平台数据与竞品动态，对“房 + 景区”组合套餐实施动态定价，跟踪 RevPAR 与渠道转化，维护平台评价与口碑。</li>
+        <li>参与运营与销售团队搭建，统筹前厅、客房与后勤排班协同，落实合规运营与公安、消防常态化检查，通过能耗监测与供应链集采控制损耗。</li>
       </ul>
       <div class="result">成果：OTA 平台各项核心指标稳步改善，形成稳定的规模化营收。</div>
-      <div class="tags"><span>标准化流程重构</span><span>数字化收益管理</span><span>团队体系搭建</span></div>
+      <div class="tags"><span>标准化流程重构</span><span>数字化收益管理</span><span>客房与房态管理</span><span>团队体系搭建</span></div>
     </div>
 
-    
 <span class="sheet-no">1 / 2</span>
 </div>
-<div class="page sheet-2">
-
-    <div class="job">
+<div class="page sheet-2"><div class="job">
       <div class="job-hd">
         <div class="job-title">张家口多乐美地滑雪度假有限公司 <span class="ind">| 冰雪旅游服务</span></div>
-        <div class="job-time">2020.09 — 2021.06</div>
+        <div class="job-time">2020.09 — 2022.04</div>
       </div>
       <div class="job-role">市场销售总监</div>
       <ul class="pts">
-        <li>统筹滑雪度假产品全生命周期管理、全渠道分销策略及市场团队运营。</li>
-        <li>熟悉门票、酒店、套餐产品管理与成本核算，通过竞品对标优化定价，提升线上产品转化。</li>
-        <li>统筹携程、飞猪、美团 OTA 战略合作争取核心资源位，推动渠道订单持续增长并拓展私域直销。</li>
-        <li>制定年度渠道销售政策与代理商返点体系，建立月度经营分析模型，动态优化渠道策略。</li>
+        <li>统筹滑雪度假产品全生命周期管理、全渠道分销策略及市场团队运营，覆盖雪票、住宿及“住宿 + 教学 + 雪票”套餐产品的策划、定价与销售闭环。</li>
+        <li>熟悉门票、酒店、套餐产品管理与成本核算，结合旺季房态与雪季客流实施竞品对标与动态定价，提升线上产品转化与住宿套餐去化。</li>
+        <li>统筹携程、飞猪、美团 OTA 战略合作争取核心资源位，推动渠道订单持续增长并拓展私域直销，维护平台评价与渠道价格体系。</li>
+        <li>制定年度渠道销售政策与代理商返点体系，建立月度经营分析模型，跟踪出租率、套餐转化与渠道贡献，动态优化渠道策略。</li>
+        <li>参与度假住宿板块的酒店管理，跟进房态管控、客房清扫与查房标准、前厅入住与退房流程，协调旺季客房排班及团队、散客接待，保障住宿产品交付质量。</li>
+        <li>协同酒店客房、餐饮与雪场运营团队，统一住宿权益、核销与接待口径，建立宾客投诉处理与平台评价闭环，统筹消防、卫生与食品安全检查，保障旺季高峰期的产品交付与宾客体验。</li>
       </ul>
-      <div class="result">成果：“住宿 + 教学 + 雪票”一站式套餐成为主要营收产品，验证“雪场景区 × 酒店”组合打法。</div>
-      <div class="tags"><span>数字化分销</span><span>经营分析模型</span><span>渠道标准化政策</span></div>
+      <div class="result">成果：“住宿 + 教学 + 雪票”一站式套餐成为主要营收产品，验证“雪场景区 × 酒店”组合打法，形成住雪联动的标准化服务与交付机制。</div>
+      <div class="tags"><span>数字化分销</span><span>酒店运营管理</span><span>经营分析模型</span><span>渠道标准化政策</span><span>住雪联动产品</span></div>
     </div>
 
     <div class="job">
@@ -256,8 +271,8 @@
       <div class="job-role">销售经理（营销中心）</div>
       <ul class="pts">
         <li>参与度假区线上线下全渠道销售运营，负责 OTA、官网、自营系统等渠道日常运营与营销活动策划执行。</li>
-        <li>制定动态价格策略，规范报价与库存管理口径，改善旺季库存周转。</li>
-        <li>统筹滑雪票、酒店套餐、观光接待等订单统计与系统登记。</li>
+        <li>制定动态价格策略，规范酒店套餐、滑雪票的报价与库存管理口径，改善旺季库存周转与客房去化。</li>
+        <li>统筹滑雪票、酒店套餐、观光接待等订单统计与系统登记，协同酒店与景区侧核销及接待口径。</li>
         <li>深度参与宝马（BMW）新车发布会等大型 MICE 团组统筹接待，确保高标准交付。</li>
       </ul>
       <div class="result">成果：支撑度假区“景区 + 酒店 + 滑雪”一体化战略落地，助力获评“国家级旅游度假区”。</div>
@@ -291,7 +306,6 @@
   </section>
 
   <footer>金星 · 景区管理 + 酒店管理 · 体系化 / 标准化 / 数字化运营管理</footer>
-
 
 <span class="sheet-no">2 / 2</span>
 </div>
